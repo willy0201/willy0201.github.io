@@ -1,5 +1,57 @@
 [
  {
+  "date": "2026-12-04",
+  "count": 8,
+  "stocks": [
+   {
+    "code": "7765",
+    "name": "中華資安",
+    "img": "pictures/2026-12-04/0.png"
+   },
+   {
+    "code": "6690",
+    "name": "安碁資訊",
+    "img": "pictures/2026-12-04/1.png"
+   },
+   {
+    "code": "4576",
+    "name": "大銀微系統",
+    "img": "pictures/2026-12-04/2.png"
+   },
+   {
+    "code": "2480",
+    "name": "敦陽科",
+    "img": "pictures/2026-12-04/3.png"
+   },
+   {
+    "code": "3029",
+    "name": "零壹",
+    "img": "pictures/2026-12-04/4.png"
+   },
+   {
+    "code": "6416",
+    "name": "瑞祺電通",
+    "img": "pictures/2026-12-04/5.png"
+   },
+   {
+    "code": "2254",
+    "name": "巨鎧精密-創",
+    "img": "pictures/2026-12-04/6.png"
+   },
+   {
+    "code": "6590",
+    "name": "普鴻",
+    "img": "pictures/2026-12-04/7.png"
+   }
+  ],
+  "close": 40963.46,
+  "prev": 42043.09,
+  "dropPts": 1079.63,
+  "dropPct": 2.57,
+  "status": "complete",
+  "failedStocks": []
+ },
+ {
   "date": "2026-11-25",
   "count": 2,
   "stocks": [
