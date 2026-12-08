@@ -1,5 +1,67 @@
 [
  {
+  "date": "2026-12-07",
+  "count": 10,
+  "stocks": [
+   {
+    "code": "3529",
+    "name": "力旺",
+    "img": "pictures/2026-12-07/0.png"
+   },
+   {
+    "code": "6690",
+    "name": "安碁資訊",
+    "img": "pictures/2026-12-07/1.png"
+   },
+   {
+    "code": "3023",
+    "name": "信邦",
+    "img": "pictures/2026-12-07/2.png"
+   },
+   {
+    "code": "8099",
+    "name": "大世科",
+    "img": "pictures/2026-12-07/3.png"
+   },
+   {
+    "code": "6199",
+    "name": "天品",
+    "img": "pictures/2026-12-07/4.png"
+   },
+   {
+    "code": "7714",
+    "name": "創泓科技",
+    "img": "pictures/2026-12-07/5.png"
+   },
+   {
+    "code": "3029",
+    "name": "零壹",
+    "img": "pictures/2026-12-07/6.png"
+   },
+   {
+    "code": "6590",
+    "name": "普鴻",
+    "img": "pictures/2026-12-07/7.png"
+   },
+   {
+    "code": "2254",
+    "name": "巨鎧精密-創",
+    "img": "pictures/2026-12-07/8.png"
+   },
+   {
+    "code": "6245",
+    "name": "立端",
+    "img": "pictures/2026-12-07/9.png"
+   }
+  ],
+  "close": 38886.28,
+  "prev": 40963.46,
+  "dropPts": 2077.18,
+  "dropPct": 5.07,
+  "status": "complete",
+  "failedStocks": []
+ },
+ {
   "date": "2026-12-04",
   "count": 8,
   "stocks": [
