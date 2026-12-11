@@ -1,5 +1,42 @@
 [
  {
+  "date": "2026-12-11",
+  "count": 5,
+  "stocks": [
+   {
+    "code": "7799",
+    "name": "禾榮科",
+    "img": "pictures/2026-12-11/0.png"
+   },
+   {
+    "code": "6590",
+    "name": "普鴻",
+    "img": "pictures/2026-12-11/1.png"
+   },
+   {
+    "code": "8272",
+    "name": "全景軟體",
+    "img": "pictures/2026-12-11/2.png"
+   },
+   {
+    "code": "6752",
+    "name": "叡揚",
+    "img": "pictures/2026-12-11/3.png"
+   },
+   {
+    "code": "4174",
+    "name": "浩鼎",
+    "img": "pictures/2026-12-11/4.png"
+   }
+  ],
+  "close": 36814.39,
+  "prev": 38880.12,
+  "dropPts": 2065.73,
+  "dropPct": 5.31,
+  "status": "complete",
+  "failedStocks": []
+ },
+ {
   "date": "2026-12-07",
   "count": 10,
   "stocks": [
