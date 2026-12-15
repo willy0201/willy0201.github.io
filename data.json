@@ -1,5 +1,62 @@
 [
  {
+  "date": "2026-12-15",
+  "count": 9,
+  "stocks": [
+   {
+    "code": "7717",
+    "name": "萊德光電-KY",
+    "img": "pictures/2026-12-15/0.png"
+   },
+   {
+    "code": "7765",
+    "name": "中華資安",
+    "img": "pictures/2026-12-15/1.png"
+   },
+   {
+    "code": "6690",
+    "name": "安碁資訊",
+    "img": "pictures/2026-12-15/2.png"
+   },
+   {
+    "code": "7714",
+    "name": "創泓科技",
+    "img": "pictures/2026-12-15/3.png"
+   },
+   {
+    "code": "2412",
+    "name": "中華電",
+    "img": "pictures/2026-12-15/4.png"
+   },
+   {
+    "code": "6416",
+    "name": "瑞祺電通",
+    "img": "pictures/2026-12-15/5.png"
+   },
+   {
+    "code": "6245",
+    "name": "立端",
+    "img": "pictures/2026-12-15/6.png"
+   },
+   {
+    "code": "6183",
+    "name": "關貿",
+    "img": "pictures/2026-12-15/7.png"
+   },
+   {
+    "code": "6423",
+    "name": "億而得",
+    "img": "pictures/2026-12-15/8.png"
+   }
+  ],
+  "close": 36102.06,
+  "prev": 37028.17,
+  "dropPts": 926.11,
+  "dropPct": 2.5,
+  "status": "complete",
+  "failedStocks": []
+ },
+ {
   "date": "2026-12-11",
   "count": 5,
   "stocks": [
