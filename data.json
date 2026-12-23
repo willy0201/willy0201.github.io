@@ -1,5 +1,168 @@
 [
  {
+  "date": "2026-12-23",
+  "count": 30,
+  "stocks": [
+   {
+    "code": "1215",
+    "name": "卜蜂",
+    "img": "pictures/2026-12-23/0.png"
+   },
+   {
+    "code": "1736",
+    "name": "喬山",
+    "img": "pictures/2026-12-23/1.png"
+   },
+   {
+    "code": "1795",
+    "name": "美時",
+    "img": "pictures/2026-12-23/2.png"
+   },
+   {
+    "code": "2254",
+    "name": "巨鎧精密-創",
+    "img": "pictures/2026-12-23/3.png"
+   },
+   {
+    "code": "2379",
+    "name": "瑞昱",
+    "img": "pictures/2026-12-23/4.png"
+   },
+   {
+    "code": "2382",
+    "name": "廣達",
+    "img": "pictures/2026-12-23/5.png"
+   },
+   {
+    "code": "2451",
+    "name": "創見",
+    "img": "pictures/2026-12-23/6.png"
+   },
+   {
+    "code": "2471",
+    "name": "資通",
+    "img": "pictures/2026-12-23/7.png"
+   },
+   {
+    "code": "2548",
+    "name": "華固",
+    "img": "pictures/2026-12-23/8.png"
+   },
+   {
+    "code": "2645",
+    "name": "長榮航太",
+    "img": "pictures/2026-12-23/9.png"
+   },
+   {
+    "code": "3005",
+    "name": "神基",
+    "img": "pictures/2026-12-23/10.png"
+   },
+   {
+    "code": "3023",
+    "name": "信邦",
+    "img": "pictures/2026-12-23/11.png"
+   },
+   {
+    "code": "3036",
+    "name": "文曄",
+    "img": "pictures/2026-12-23/12.png"
+   },
+   {
+    "code": "3130",
+    "name": "一零四",
+    "img": "pictures/2026-12-23/13.png"
+   },
+   {
+    "code": "3596",
+    "name": "智易",
+    "img": "pictures/2026-12-23/14.png"
+   },
+   {
+    "code": "4536",
+    "name": "拓凱",
+    "img": "pictures/2026-12-23/15.png"
+   },
+   {
+    "code": "5288",
+    "name": "豐祥-KY",
+    "img": "pictures/2026-12-23/16.png"
+   },
+   {
+    "code": "5388",
+    "name": "中磊",
+    "img": "pictures/2026-12-23/17.png"
+   },
+   {
+    "code": "6183",
+    "name": "關貿",
+    "img": "pictures/2026-12-23/18.png"
+   },
+   {
+    "code": "6214",
+    "name": "精誠",
+    "img": "pictures/2026-12-23/19.png"
+   },
+   {
+    "code": "6285",
+    "name": "啟碁",
+    "img": "pictures/2026-12-23/20.png"
+   },
+   {
+    "code": "6446",
+    "name": "藥華藥",
+    "img": "pictures/2026-12-23/21.png"
+   },
+   {
+    "code": "6670",
+    "name": "復盛應用",
+    "img": "pictures/2026-12-23/22.png"
+   },
+   {
+    "code": "6782",
+    "name": "視陽",
+    "img": "pictures/2026-12-23/23.png"
+   },
+   {
+    "code": "6914",
+    "name": "阜爾運通",
+    "img": "pictures/2026-12-23/24.png"
+   },
+   {
+    "code": "7765",
+    "name": "中華資安",
+    "img": "pictures/2026-12-23/25.png"
+   },
+   {
+    "code": "7786",
+    "name": "東方風能",
+    "img": "pictures/2026-12-23/26.png"
+   },
+   {
+    "code": "7823",
+    "name": "奧義賽博-KY創",
+    "img": "pictures/2026-12-23/27.png"
+   },
+   {
+    "code": "8478",
+    "name": "東哥遊艇",
+    "img": "pictures/2026-12-23/28.png"
+   },
+   {
+    "code": "9939",
+    "name": "宏全",
+    "img": "pictures/2026-12-23/29.png"
+   }
+  ],
+  "close": 37271.13,
+  "prev": 38667.49,
+  "dropPts": 1396.36,
+  "dropPct": 3.61,
+  "status": "complete",
+  "failedStocks": [],
+  "source": "reconstructed"
+ },
+ {
   "date": "2026-12-22",
   "count": 55,
   "stocks": [
